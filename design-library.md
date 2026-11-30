@@ -2,7 +2,7 @@
 
 Cross-project reference library for UI/UX work: where to look for patterns, visual direction and components, what each source is good for, and what its licence allows.
 
-Compiled 26 September 2026; last updated 21 November 2026. Project-specific decisions (tokens, journeys, approved layouts) belong in each project's own docs.
+Compiled 26 September 2026; last updated 30 November 2026. Project-specific decisions (tokens, journeys, approved layouts) belong in each project's own docs.
 
 ## Rules
 
@@ -187,7 +187,7 @@ Compiled 26 September 2026; last updated 21 November 2026. Project-specific deci
 
 ## Studied designs
 
-Single designs found on social posts and studied as references. Each entry says what the pattern is good for in any product; what was proposed for a specific project stays in that project's study.
+Single designs found on social posts or live sites and studied as references. Each entry says what the pattern is good for in any product; what was proposed for a specific project stays in that project's study.
 
 ### Arbling — AI store-visibility dashboard concept (by @uiuximran)
 [Threads post](https://www.threads.com/share/BATPfkvG7k)
@@ -204,4 +204,80 @@ Single designs found on social posts and studied as references. Each entry says 
   - upgrade and lock screens;
   - brand-logo chips.
   Its confirm card also says $542/year while its total says $948/year. The figures in a summary must be the ones actually submitted.
+- **Reuse:** reference only; the design belongs to its maker, with no rights to its images or layout.
+
+### Lonser — AI career-agent landing page concept (by @uisabor)
+[X post](https://x.com/uisabor/status/2126605560967831902)
+- **What it is:** a still image of a landing-page concept, posted 28 Nov 2026. It shows a hero and one feature section for an AI agent that matches people to jobs. The designer says in the replies that it is their original work. Lonser is not a real product; no live site, demo, source or price exists.
+- **Use for:**
+  - a strict two-colour palette (cobalt blue and warm sand) with one small accent;
+  - one textured, hand-made-looking illustration that carries the product idea, instead of 3D shapes or glow;
+  - a hero whose illustration becomes the next section's background, so the sections flow without a hard break;
+  - explaining an agent by showing it: a chat card in the centre, with lines out to example questions on one side and their results on the other;
+  - product mock-ups drawn in the brand's own colours;
+  - emphasis in a headline by mixing two weights of one colour.
+- **Don't copy:**
+  - low-contrast small text on the sand background, and faded decorative pills;
+  - real companies' logos as placeholder customers;
+  - rough copy ("Start for Now!", a "Write down" input placeholder) and an agent name ("Fanora") that doesn't match the brand.
+- **Build note:** everything except the illustration is plain HTML and CSS. The grainy spiral needs a custom illustration or a dithering effect (Componentry has dither components).
+- **Reuse:** reference only; the design belongs to its maker, with no rights to its images or layout.
+
+### Browserbase — browser infrastructure for AI agents
+[Site](https://www.browserbase.com) · [Mobbin](https://mobbin.com/sites/sections/8616612a-cd9d-478e-969c-a11502c3d35b)
+- **What it is:** a live landing page, checked 30 Nov 2026. A centred headline on an orange highlight bar sits above a pixel-dithered mountain range that fills the bottom of the hero, under a pale, pixel-noise sky. Found while looking for sites like Lonser; it is the closest in layout.
+- **Use for:**
+  - a centred headline above a wide landscape that fills the lower half of the hero;
+  - dithering as the texture, a pixel version of grain;
+  - one highlight colour behind the headline instead of coloured text.
+- **Don't copy:** the mountains use five or more colours, so it is busier than a strict two-colour palette.
+- **Reuse:** reference only; the design and imagery belong to Browserbase.
+
+### Vizcom — AI design tool for product designers
+[Site](https://www.vizcom.com) · [Mobbin](https://mobbin.com/sites/sections/ea8b50e2-1c36-4925-bf02-59d901080f1a)
+- **What it is:** a live landing page, checked 30 Nov 2026. Rough pencil sketches (a jacket, a car on a grid, a chair) sit in a carousel behind an oversized "Make it real" headline on warm grey paper. Blue appears only on the main buttons.
+- **Use for:**
+  - illustrations in the product's own medium (sketches for a sketching tool);
+  - a headline and drawings that overlap;
+  - keeping colour for the main action only.
+- **Don't copy:** the headline runs off the edge and behind the drawings. It only works because it is two short words.
+- **Reuse:** reference only; the design and sketches belong to Vizcom.
+
+### Greptile — AI code reviewer
+[Site](https://www.greptile.com) · [Mobbin](https://mobbin.com/sites/sections/18ef51c5-a6ee-4562-925c-d57fd0f1284d)
+- **What it is:** a live landing page, checked 30 Nov 2026. A halftone-printed lizard with a thin green outline bleeds off the right edge, on light grey with a faint dotted grid. A heavy dark-slate headline, monospace labels and one green accent complete it.
+- **Use for:**
+  - a halftone (dot-screen) image as the only illustration;
+  - one accent colour carried through the announcement bar, the image outline and the main button;
+  - monospace for small labels next to a heavy sans headline.
+- **Reuse:** reference only; the design and imagery belong to Greptile.
+
+### illoca (Plamo) — agentic 3D modelling workspace
+[Site](https://illoca.com) · [Mobbin](https://mobbin.com/sites/sections/a89d4adb-7da0-49a9-bbd6-3afdd2242aa2)
+- **What it is:** a live landing page, checked 30 Nov 2026. Cream graph paper with cobalt blue and one orange accent, the closest palette to Lonser. Sections open with folder-style tabs, features sit on numbered index-card panels, and small handwritten-style coordinates sit in the corners.
+- **Use for:**
+  - blue and orange on cream;
+  - paper metaphors (graph paper, folder tabs, index cards) to mark sections;
+  - a soft dark-grey headline instead of black.
+- **Don't copy:**
+  - the dark product video in the hero, which breaks the paper feel;
+  - grey text on the sand panels without checking its contrast.
+- **Reuse:** reference only; the design belongs to illoca.
+
+### Hermes Agent — open-source AI agent (by Nous Research)
+[Site](https://hermes-agent.nousresearch.com) · [Mobbin, earlier blue version](https://mobbin.com/sites/sections/e9c68c38-072b-403d-8888-26042d246b35)
+- **What it is:** a live landing page, checked 30 Nov 2026. An engraved classical figure with many arms holds strands of lines that burst outward, beside a tall, narrow headline and an install-command box. It is dark navy with silver engraving now; Mobbin's earlier capture shows the same page in electric blue and white with a serif headline, which is closer to Lonser's two-colour feel.
+- **Use for:**
+  - an engraving or etching as the hero image;
+  - the install command in the hero of a developer product;
+  - a page in one strong blue with white line art (the earlier version).
+- **Reuse:** reference only; the design and artwork belong to Nous Research.
+
+### Heron AI — AI agent for design tools, concept (by Bearplus agency)
+[Mobbin](https://mobbin.com/sites/sections/76dab96c-c33d-4d52-944b-7d32dc2274fa)
+- **What it is:** a concept site, seen only in Mobbin's capture; the page itself says Bearplus made it. An etched drawing of a modernist house with bare trees sits on cream paper, framed by thin grid lines, crop marks and coordinates, with one red accent and a bold uppercase headline. No live site was found (30 Nov 2026).
+- **Use for:**
+  - technical-drawing details (crop marks, coordinates, thin grid lines) as decoration;
+  - one red accent on cream;
+  - a single detailed drawing as the whole hero.
 - **Reuse:** reference only; the design belongs to its maker, with no rights to its images or layout.
